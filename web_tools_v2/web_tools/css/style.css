@@ -1,0 +1,17 @@
+.connection_control {
+  display: flex;
+  justify-content: center;
+}
+
+.command_control {
+  display: flex;
+  justify-content: center;
+  max-width: fit-content;
+}
+
+.image_control {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  max-height: 50px;
+}
